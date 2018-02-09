@@ -55,7 +55,8 @@ Welcome to the Sistemas-Computacionales wiki!
 * Analysis of Multi-party Human Interaction towards a Robot Mediator
 * Growing Growth Mindset with a Social Robot Peer
 ---
-
+|Articles Index|
+|--------------|
 |**A**|
 | A Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience|
 | Analysis of Multi-party Human Interaction towards a Robot Mediator|
