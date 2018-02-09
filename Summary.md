@@ -55,3 +55,7 @@ Articles by student.
 * Analysis of Multi-party Human Interaction towards a Robot Mediator
 * Growing Growth Mindset with a Social Robot Peer
 ---
+
+#### Jhonathan Abreu
+* Robots for Humanity: Using Assistive Robots to Empower People with Disabilities
+---
