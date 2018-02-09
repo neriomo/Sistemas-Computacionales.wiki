@@ -13,6 +13,7 @@
 | ConBe Robot: The Development of Self-Perception and Expression in Face-to-Face Interaction|
 | CoWoOZ - A cloud-based teleoperation platform for social robotics|
 | CRALA: Towards A Domain Specific Language of Architecture-Centric Cloud Robotics|
+| Co-Robotic Cane: A New Robotic Navigation Aid for the Visually Impaired|
 |**D**|
 | Design of a Cloud Robotics Visual Platform|
 |**E**|
