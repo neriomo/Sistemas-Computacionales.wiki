@@ -10,9 +10,9 @@
 | Cloud Robotics: A Software Architecture|
 | Cloud-assisted Humanoid Robotics for Affective Interaction|
 | Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
+| ConBe Robot: The Development of Self-Perception and Expression in Face-to-Face Interaction|
 | CoWoOZ - A cloud-based teleoperation platform for social robotics|
 | CRALA: Towards A Domain Specific Language of Architecture-Centric Cloud Robotics|
-| ConBe Robot: The Development of Self-Perception and Expression in Face-to-Face Interaction|
 |**D**|
 | Design of a Cloud Robotics Visual Platform|
 |**E**|
