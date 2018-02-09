@@ -46,5 +46,6 @@
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression|
 | Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
+| The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
 |**"**|
 | "ARISCO" UN ROBOT SOCIAL CON CAPACIDAD DE INTERACCION, MOTIVACION Y APRENDIZAJE|
