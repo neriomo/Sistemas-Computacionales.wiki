@@ -35,6 +35,7 @@
 | RoboParrot 2.0: A Multi-Purpose Social Robot|
 | Robot Social Skills for Enhancing Social Interaction in Physical Training|
 | ROSBOT: A Low-Cost Autonomous Social Robot|
+| Robots for Humanity: Using Assistive Robots to Empower People with Disabilities|
 |**S**|
 | SNS Agency Robot for Elderly People using External Cloud-based Services|
 | Social Media Intermediation Robot for Elderly People using External Cloud-based Services|
