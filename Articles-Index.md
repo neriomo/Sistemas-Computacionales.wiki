@@ -19,6 +19,7 @@
 | Design of a Cloud Robotics Visual Platform|
 |**E**|
 | Emobie : A Robot Companion for Children with Anxiety|
+| Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 |**F**|
 | Field Trial of Networked Social Robots in a Shopping Mall|
 |**G**|
