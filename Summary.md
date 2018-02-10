@@ -25,6 +25,7 @@ Articles by student.
 
 #### Julian Briceño
 * ProCRob Architecture for Personalized Social Robotics
+* A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models
 ---
 
 #### Kenia Vergara
