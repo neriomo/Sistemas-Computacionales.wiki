@@ -2,6 +2,7 @@
 |--------------|
 |**A**|
 | A Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience|
+|A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
 | Analysis of Multi-party Human Interaction towards a Robot Mediator|
 | An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
 | Assisted Robot Navigation based on Speech Recognition and Synthesis|
