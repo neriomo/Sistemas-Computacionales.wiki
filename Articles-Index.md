@@ -2,6 +2,7 @@
 |--------------|
 |**A**|
 | A Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience|
+| A cloud based chat robot using dialogue histories for elderly people|
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
 | A Robot as a Teaching Assistant in an English Class|
@@ -16,6 +17,7 @@
 | An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
 | Assisted Robot Navigation based on Speech Recognition and Synthesis|
 |**C**|
+| Cloud Based VR System with Immersive Interfaces to Collect Multimodal Data in Human-Robot Interaction|
 | Cloud Robotics: Architecture, Challenges and Applications|
 | Cloud Robotics: A Software Architecture|
 | Cloud-assisted Humanoid Robotics for Affective Interaction|
@@ -57,6 +59,7 @@
 | My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment|
 |**P**|
 | ProCRob Architecture for Personalized Social Robotics|
+| Proposal of a Cloud-based Agent for Social Human-Robot Interaction that Learns from the Human Experimenters|
 | Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
 |**R**|
 | r-Learning Services for Elementary School Students with a Teaching Assistant Robot|
