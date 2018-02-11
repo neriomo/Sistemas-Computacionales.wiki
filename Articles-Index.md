@@ -6,10 +6,12 @@
 | A Humanoid Robot as a Teaching assistant for primary education|
 | A Robot as a Teaching Assistant in an English Class|
 | A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
+| A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
 | A Study for Assistant Robotic System using Motion Capture Method for Adapting to Human-robot Interface|
 | Adaptation of Robot Physical Behaviour to Human Fatigue in Human-Robot Co-Manipulation|
 | Adaptation to a humanoid robot in a collaborative joint task|
 | Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
+| An Architecture for Emotional and Context-Aware Associative Learning for Robot Companions|
 | Analysis of Multi-party Human Interaction towards a Robot Mediator|
 | An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
 | Assisted Robot Navigation based on Speech Recognition and Synthesis|
@@ -18,7 +20,9 @@
 | Cloud Robotics: A Software Architecture|
 | Cloud-assisted Humanoid Robotics for Affective Interaction|
 | Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
+| Cognitive Architectures for Social Human-Robot Interaction|
 | ConBe Robot: The Development of Self-Perception and Expression in Face-to-Face Interaction|
+| Control Architecture Design for Intelligent Robot Assisted Intervention for Children with Autism|
 | CoWoOZ - A cloud-based teleoperation platform for social robotics|
 | CRALA: Towards A Domain Specific Language of Architecture-Centric Cloud Robotics|
 | Co-Robotic Cane: A New Robotic Navigation Aid for the Visually Impaired|
@@ -49,6 +53,7 @@
 | Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education|
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
+| Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress|
 | My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment|
 |**P**|
 | ProCRob Architecture for Personalized Social Robotics|
@@ -65,6 +70,7 @@
 | Robots for Humanity: Using Assistive Robots to Empower People with Disabilities|
 | Robots and NEE Learning by playing with robots in an inclusive school setting|
 |**S**|
+| Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|
 | SNS Agency Robot for Elderly People using External Cloud-based Services|
 | Social Media Intermediation Robot for Elderly People using External Cloud-based Services|
 | Social-Aware Robot Navigation in Urban Environments|
