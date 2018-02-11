@@ -21,6 +21,11 @@ Articles by student.
 * Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues
 * SNS Agency Robot for Elderly People using External Cloud-based Services
 * Social Media Intermediation Robot for Elderly People using External Cloud-based Services
+* Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly.
+* Proposal of a Cloud-based Agent for Social Human-Robot Interaction that Learns from the Human Experimenters.
+* Cloud Based VR System with Immersive Interfaces to Collect Multimodal Data in Human-Robot Interaction.
+* A cloud based chat robot using dialogue histories for elderly people.
+
 ---
 
 #### Julian Briceño
