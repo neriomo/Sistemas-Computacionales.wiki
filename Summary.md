@@ -62,3 +62,39 @@ Articles by student.
 * Co-Robotic Cane: A New Robotic Navigation Aid for the Visually Impaired
 * The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia
 ---
+
+#### Jesús García
+* A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots
+* A Study for Assistant Robotic System using Motion Capture Method for Adapting to Human-robot Interface.pdf
+* Adaptation of Robot Physical Behaviour to Human Fatigue in Human-Robot Co-Manipulation
+* Adaptation to a humanoid robot in a collaborative joint task
+* Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Inde
+* Development of a Quadruped Robot with Redundant DOFs for High-degree of Functionality and Adaptation
+* Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments
+* Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction
+* Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction
+* Reference Adaptation for Robots in Physical Interactions With Unknown Environments
+* Who Should Robots Adapt to within a Multi-Party Interaction in a Public Space
+---
+
+#### Miguelangel Regalado
+* A Humanoid Robot as a Teaching assistant for primary education
+* A Robot as a Teaching Assistant in an English Class
+* Deploying Social Robots as Teaching Aid in Pre-school K2 Classes
+* Design of a Long-Distance-Controlled Robot System for Distance Education
+* Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education
+* Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors
+* Interactive Social Robots in Special Education.pdf
+* Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education
+* Making Live Theatre with Multiple Robots as Actors
+* My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment
+* Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class
+* Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality
+* Robots and NEE Learning by playing with robots in an inclusive school setting
+* Social Robot as an Assistive Tool in the Classroom
+* Teaching Assistant Robot ROBOSEM in English Class and Practical Issues for its Diffusion
+* The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students
+* Using Robot to Motivate Computational Thinking in High School Students
+* You Win I Lose Towards Adapting Robots Teaching Strategy
+* r-Learning Services for Elementary School Students with a Teaching Assistant Robot
+---
