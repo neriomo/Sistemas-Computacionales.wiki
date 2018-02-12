@@ -86,7 +86,7 @@
 | The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression|
 | Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
-| The_Expression_of_Mental_States_in_a_Humanoid_Robot|
+| The Expression of Mental States in a Humanoid Robot|
 |**U**|
 | Using Robot to Motivate Computational Thinking in High School Students|
 |**W**|
@@ -94,6 +94,5 @@
 |**Y**|
 | You Win I Lose Towards Adapting Robots Teaching Strategy|
 |**"**|
-| "ARISCO" UN ROBOT SOCIAL CON CAPACIDAD DE INTERACCION, MOTIVACION Y APRENDIZAJE|
 |**RECHAZADOS**|
 | Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
