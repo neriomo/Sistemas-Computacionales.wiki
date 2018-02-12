@@ -9,6 +9,7 @@
 | A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
 | A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
 | A Study for Assistant Robotic System using Motion Capture Method for Adapting to Human-robot Interface|
+| A Web services based solution for the NAO Robot in Cloud Robotics environment|
 | Adaptation of Robot Physical Behaviour to Human Fatigue in Human-Robot Co-Manipulation|
 | Adaptation to a humanoid robot in a collaborative joint task|
 | Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
@@ -21,7 +22,6 @@
 | Cloud Robotics: Architecture, Challenges and Applications|
 | Cloud Robotics: A Software Architecture|
 | Cloud-assisted Humanoid Robotics for Affective Interaction|
-| Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
 | Cognitive Architectures for Social Human-Robot Interaction|
 | ConBe Robot: The Development of Self-Perception and Expression in Face-to-Face Interaction|
 | Control Architecture Design for Intelligent Robot Assisted Intervention for Children with Autism|
@@ -94,3 +94,5 @@
 | You Win I Lose Towards Adapting Robots Teaching Strategy|
 |**"**|
 | "ARISCO" UN ROBOT SOCIAL CON CAPACIDAD DE INTERACCION, MOTIVACION Y APRENDIZAJE|
+|**RECHAZADOS**|
+| Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
