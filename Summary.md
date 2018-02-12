@@ -40,7 +40,7 @@ Articles by student.
 ---
 
 #### Kenia Vergara
-* “ARISCO” UN ROBOT SOCIAL CON CAPACIDAD DE INTERACCION, MOTIVACION Y APRENDIZAJE
+* The Expression of Mental States in a Humanoid Robot
 ---
 #### Luis Sanchez
 * An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot
