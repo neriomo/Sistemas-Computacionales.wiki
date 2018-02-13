@@ -22,6 +22,8 @@
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |**C**|
+| Cloud based low cost educational robot - IEEE-2013 |
+| Cloud-Based Robot Grasping with the Google Object Recognition Engine |
 | Cloud Based VR System with Immersive Interfaces to Collect Multimodal Data in Human-Robot Interaction|
 | Cloud Robotics: Architecture, Challenges and Applications|
 | Cloud Robotics: A Software Architecture|
@@ -51,7 +53,6 @@
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
 | Growing Growth Mindset with a Social Robot Peer|
 |**H**|
-| Human Body Trajectory Generation Using Point Cloud Data for Robotics Massage Applications|
 | Human capacitites for emotion recognition and their implications for computer vision|
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
@@ -110,3 +111,4 @@
 |3D model based continous emotion recognition|
 |**RECHAZADOS**|
 | Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
+| Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience |
