@@ -90,6 +90,7 @@ Articles by student.
 * Improving Human-Human Collaboration Between Children With a Social Robot
 * Analysis of Multi-party Human Interaction towards a Robot Mediator
 * Growing Growth Mindset with a Social Robot Peer
+* The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot
 ---
 
 #### Jhonathan Abreu
