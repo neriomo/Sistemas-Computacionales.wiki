@@ -5,6 +5,7 @@
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
 | A mixed bag of emotions: Model, Predict, and transfer emotions distributions|
+| A Model for an Emotional Respondent Robot
 | A Robot as a Teaching Assistant in an English Class|
 | A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
 | A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
@@ -39,6 +40,7 @@
 | Deploying Social Robots as Teaching Aid in Pre-school K2 Classes|
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
+| Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities|
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
 | Development of a Quadruped Robot with Redundant DOFs for High-degree of Functionality and Adaptation|
 | Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
@@ -46,8 +48,12 @@
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
 | Emobie : A Robot Companion for Children with Anxiety|
 | Emotion recognition in context|
+| Emotional Intelligence in Robots|
+| Emotional or Social How to Enhance Human Robot|
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
+| Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
 |**F**|
+| Faces of Emotion Investigating Emotional Facial Expressions Towards|
 | Field Trial of Networked Social Robots in a Shopping Mall|
 |**G**|
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
@@ -60,16 +66,19 @@
 | Integrating geometric and textual features for facial emotion classification using SVM frameworks|
 | Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction|
 | Interactive Social Robots in Special Education|
+| Investigating the Real World Impact of Emotion Portrayal through|
 | Improving Human-Human Collaboration Between Children With a Social Robot|
 |**K**|
 | Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education|
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
+| Mirroring Emotion System On line Synthesizing|
 | Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress|
 | Multimodal emotion recognition using deep learning architectures|
 |Multimodal spontaneous emotion corpus for human behavior analysis|
 | My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment|
 |**P**|
+| Personalized Robot Emotion Representation through Retrieval of Memories|
 | ProCRob Architecture for Personalized Social Robotics|
 | Proposal of a Cloud-based Agent for Social Human-Robot Interaction that Learns from the Human Experimenters|
 | Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
@@ -94,13 +103,14 @@
 | Sparse coding trees with applications to emotion classification|
 |**T**|
 | Teaching Assistant Robot ROBOSEM in English Class and Practical Issues for its Diffusion|
+| Teaching Emotion Expressions to a Human|
 | Technique for automatic emotion recognition by body gestures analysis|
 | The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students|
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression|
 | Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
-| The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
 | The Expression of Mental States in a Humanoid Robot|
+| The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
 |**U**|
 | Using Robot to Motivate Computational Thinking in High School Students|
 |**W**|
