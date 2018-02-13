@@ -24,7 +24,6 @@
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |**C**|
-
 | Child, Robot and Educational Material A Triadic Interaction|
 | Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot|
 | Cloud-assisted Humanoid Robotics for Affective Interaction|
