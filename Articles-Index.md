@@ -1,7 +1,6 @@
 |Articles Index|
 |--------------|
 |**A**|
-| A Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience|
 | A cloud based chat robot using dialogue histories for elderly people|
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
