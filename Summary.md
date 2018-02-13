@@ -1,10 +1,10 @@
 Articles by student.
 
 #### Carlos Santiago
-* A Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience
+* Cloud based low cost educational robot - IEEE-2013
+* Cloud-Based Robot Grasping with the Google Object Recognition Engine
 * Cloud Robotics: Architecture, Challenges and Applications
 * Cloud Robotics: A Software Architecture
-* Human Body Trajectory Generation Using Point Cloud Data for Robotics Massage Applications
 * Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring
 ---
 
