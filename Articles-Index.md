@@ -108,6 +108,7 @@
 | The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students|
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression|
+| The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot|
 | Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
 | The Expression of Mental States in a Humanoid Robot|
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
