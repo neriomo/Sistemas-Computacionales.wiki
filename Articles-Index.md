@@ -5,6 +5,7 @@
 | A cloud based chat robot using dialogue histories for elderly people|
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
+| A mixed bag of emotions: Model, Predict, and transfer emotions distributions|
 | A Robot as a Teaching Assistant in an English Class|
 | A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
 | A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
@@ -17,6 +18,10 @@
 | Analysis of Multi-party Human Interaction towards a Robot Mediator|
 | An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
 | Assisted Robot Navigation based on Speech Recognition and Synthesis|
+| Automatic detection of emotion valence on faces using consumer depth cameras|
+| Automatic emotion recognition in robot children interaction for ASD treatment|
+|**B**|
+|Bimodal information analysis for emotion recognition|
 |**C**|
 | Cloud Based VR System with Immersive Interfaces to Collect Multimodal Data in Human-Robot Interaction|
 | Cloud Robotics: Architecture, Challenges and Applications|
@@ -29,14 +34,17 @@
 | CRALA: Towards A Domain Specific Language of Architecture-Centric Cloud Robotics|
 | Co-Robotic Cane: A New Robotic Navigation Aid for the Visually Impaired|
 |**D**|
+| Deep spacio-temporal features for multimodal emotion recognition|
 | Deploying Social Robots as Teaching Aid in Pre-school K2 Classes|
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
 | Development of a Quadruped Robot with Redundant DOFs for High-degree of Functionality and Adaptation|
+| Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
 |**E**|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
 | Emobie : A Robot Companion for Children with Anxiety|
+| Emotion recognition in context|
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 |**F**|
 | Field Trial of Networked Social Robots in a Shopping Mall|
@@ -45,9 +53,11 @@
 | Growing Growth Mindset with a Social Robot Peer|
 |**H**|
 | Human Body Trajectory Generation Using Point Cloud Data for Robotics Massage Applications|
+| Human capacitites for emotion recognition and their implications for computer vision|
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
 |**I**|
+| Integrating geometric and textual features for facial emotion classification using SVM frameworks|
 | Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction|
 | Interactive Social Robots in Special Education|
 | Improving Human-Human Collaboration Between Children With a Social Robot|
@@ -56,6 +66,8 @@
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
 | Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress|
+| Multimodal emotion recognition using deep learning architectures|
+|Multimodal spontaneous emotion corpus for human behavior analysis|
 | My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment|
 |**P**|
 | ProCRob Architecture for Personalized Social Robotics|
@@ -79,8 +91,10 @@
 | Social-Aware Robot Navigation in Urban Environments|
 | Social Robot as an Assistive Tool in the Classroom|
 | Socially Aware Motion Planning with Deep Reinforcement Learning|
+| Sparse coding trees with applications to emotion classification|
 |**T**|
 | Teaching Assistant Robot ROBOSEM in English Class and Practical Issues for its Diffusion|
+| Technique for automatic emotion recognition by body gestures analysis|
 | The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students|
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression|
@@ -93,6 +107,7 @@
 | Who Should Robots Adapt to within a Multi-Party Interaction in a Public Space|
 |**Y**|
 | You Win I Lose Towards Adapting Robots Teaching Strategy|
-|**"**|
+|**[0.9]**|
+|3D model based continous emotion recognition|
 |**RECHAZADOS**|
 | Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
