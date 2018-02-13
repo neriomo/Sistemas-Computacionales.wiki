@@ -2,59 +2,73 @@
 |--------------|
 |**A**|
 | A cloud based chat robot using dialogue histories for elderly people|
+| Adaptation of Robot Physical Behaviour to Human Fatigue in Human-Robot Co-Manipulation|
+| Adaptation to a humanoid robot in a collaborative joint task|
+| Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
 | A mixed bag of emotions: Model, Predict, and transfer emotions distributions|
 | A Model for an Emotional Respondent Robot
+| Analysis of Multi-party Human Interaction towards a Robot Mediator|
+| An Architecture for Emotional and Context-Aware Associative Learning for Robot Companions|
+| An investigation of the needs on educational robots|
+| An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
 | A Robot as a Teaching Assistant in an English Class|
 | A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
 | A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
-| A Study for Assistant Robotic System using Motion Capture Method for Adapting to Human-robot Interface|
-| A Web services based solution for the NAO Robot in Cloud Robotics environment|
-| Adaptation of Robot Physical Behaviour to Human Fatigue in Human-Robot Co-Manipulation|
-| Adaptation to a humanoid robot in a collaborative joint task|
-| Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
-| An Architecture for Emotional and Context-Aware Associative Learning for Robot Companions|
-| Analysis of Multi-party Human Interaction towards a Robot Mediator|
-| An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
 | Assisted Robot Navigation based on Speech Recognition and Synthesis|
+| A Study for Assistant Robotic System using Motion Capture Method for Adapting to Human-robot Interface|
 | Automatic detection of emotion valence on faces using consumer depth cameras|
 | Automatic emotion recognition in robot children interaction for ASD treatment|
+| A Web services based solution for the NAO Robot in Cloud Robotics environment|
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |**C**|
-| Cloud based low cost educational robot - IEEE-2013 |
+
+| Child, Robot and Educational Material A Triadic Interaction|
+| Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot|
+| Cloud-assisted Humanoid Robotics for Affective Interaction|
 | Cloud-Based Robot Grasping with the Google Object Recognition Engine |
+| Cloud based low cost educational robot - IEEE-2013 |
+| Cloud based low cost educational robot|
 | Cloud Based VR System with Immersive Interfaces to Collect Multimodal Data in Human-Robot Interaction|
 | Cloud Robotics: Architecture, Challenges and Applications|
 | Cloud Robotics: A Software Architecture|
-| Cloud-assisted Humanoid Robotics for Affective Interaction|
+| Co-Robotic Cane: A New Robotic Navigation Aid for the Visually Impaired|
 | Cognitive Architectures for Social Human-Robot Interaction|
+| Computational Vision Applied to The Monitoring of Mobile Robots in Educational Robotic Scenarios|
 | ConBe Robot: The Development of Self-Perception and Expression in Face-to-Face Interaction|
 | Control Architecture Design for Intelligent Robot Assisted Intervention for Children with Autism|
 | CoWoOZ - A cloud-based teleoperation platform for social robotics|
 | CRALA: Towards A Domain Specific Language of Architecture-Centric Cloud Robotics|
-| Co-Robotic Cane: A New Robotic Navigation Aid for the Visually Impaired|
 |**D**|
 | Deep spacio-temporal features for multimodal emotion recognition|
 | Deploying Social Robots as Teaching Aid in Pre-school K2 Classes|
+| Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities|
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
-| Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities|
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
 | Development of a Quadruped Robot with Redundant DOFs for High-degree of Functionality and Adaptation|
+| Development of Biologically Inspired Educational Robots Based on Gliding Locomotion|
 | Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
+| Donnie Robot: Towards an Accessible And Educational Robot for Visually Impaired People|
 |**E**|
-| Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
+| Educational Outdoor Mobile Robot for Trash Pickup|
+| Educational Robots as Collaborative Learning Objects for Teaching Computer Science|
+| Educational Robots as Promotors of Cultural?Development|
+| Effects of Collaborative Learning between Educational-Support Robots and Children who Potential Symptoms of a Development Disability|
 | Emobie : A Robot Companion for Children with Anxiety|
-| Emotion recognition in context|
 | Emotional Intelligence in Robots|
 | Emotional or Social How to Enhance Human Robot|
+| Emotion recognition in context|
+| Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
+| Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
 |**F**|
 | Faces of Emotion Investigating Emotional Facial Expressions Towards|
 | Field Trial of Networked Social Robots in a Shopping Mall|
+| Fostering Science and Technology Interest in Chilean Children with Educational Robot Kits|
 |**G**|
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
 | Growing Growth Mindset with a Social Robot Peer|
@@ -63,15 +77,22 @@
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
 |**I**|
-| Integrating geometric and textual features for facial emotion classification using SVM frameworks|
-| Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction|
-| Interactive Social Robots in Special Education|
-| Investigating the Real World Impact of Emotion Portrayal through|
+| Impact of Using an Educational Robot-Based?Learning System on Students Motivation in Elementary Education|
 | Improving Human-Human Collaboration Between Children With a Social Robot|
+| Incorporating educational robots and visual programming environments in introductory programming courses|
+| Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction|
+| Integrating Arduino-based Educational Mobile Robots in ROS|
+| Integrating geometric and textual features for facial emotion classification using SVM frameworks|
+| Interactive Social Robots in Special Education|
+| Introducing i-puck An Educational Mobile Robot|
+| Investigating the Real World Impact of Emotion Portrayal through|
 |**K**|
 | Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education|
+|**L**|
+| Long Term Effects of Educational Robots on a Grade 9 Girls Perceptions of Science and Math|
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
+| MiniDelta Educational Robot with Parallel Kinematic Structure|
 | Mirroring Emotion System On line Synthesizing|
 | Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress|
 | Multimodal emotion recognition using deep learning architectures|
@@ -79,39 +100,44 @@
 | My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment|
 |**P**|
 | Personalized Robot Emotion Representation through Retrieval of Memories|
+| Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
+| Preliminary Design of Interactive Visual Mobile Programming on Educational Robot ADROIT V1|
 | ProCRob Architecture for Personalized Social Robotics|
 | Proposal of a Cloud-based Agent for Social Human-Robot Interaction that Learns from the Human Experimenters|
-| Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
 |**R**|
 | r-Learning Services for Elementary School Students with a Teaching Assistant Robot|
 | Rapyuta: A Cloud Robotics Platform|
 | Reference Adaptation for Robots in Physical Interactions With Unknown Environments|
-| Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
 | RoboParrot 2.0: A Multi-Purpose Social Robot|
 | Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality|
+| Robots and NEE Learning by playing with robots in an inclusive school setting|
+| Robots for Humanity: Using Assistive Robots to Empower People with Disabilities|
 | Robot Social Skills for Enhancing Social Interaction in Physical Training|
 | ROSBOT: A Low-Cost Autonomous Social Robot|
-| Robots for Humanity: Using Assistive Robots to Empower People with Disabilities|
-| Robots and NEE Learning by playing with robots in an inclusive school setting|
+| Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
 |**S**|
+| Secure handwriting using a robot arm for educational purpose|
 | Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|
 | SNS Agency Robot for Elderly People using External Cloud-based Services|
-| Social Media Intermediation Robot for Elderly People using External Cloud-based Services|
 | Social-Aware Robot Navigation in Urban Environments|
-| Social Robot as an Assistive Tool in the Classroom|
 | Socially Aware Motion Planning with Deep Reinforcement Learning|
+| Social Media Intermediation Robot for Elderly People using External Cloud-based Services|
+| Social Robot as an Assistive Tool in the Classroom|
+| Social Robots in Educational Institutions|
 | Sparse coding trees with applications to emotion classification|
+| Spiderino a low-cost robot for swarm research and educational purposes|
 |**T**|
 | Teaching Assistant Robot ROBOSEM in English Class and Practical Issues for its Diffusion|
 | Teaching Emotion Expressions to a Human|
 | Technique for automatic emotion recognition by body gestures analysis|
 | The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students|
-| The Real-Time Facial Imitation by a Social Humanoid Robot|
+| The Expression of Mental States in a Humanoid Robot|
 | The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression|
 | The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot|
-| Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
-| The Expression of Mental States in a Humanoid Robot|
+| The Real-Time Facial Imitation by a Social Humanoid Robot|
+| The Role that an Educational Robot Plays|
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
+| Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
 |**U**|
 | Using Robot to Motivate Computational Thinking in High School Students|
 |**W**|
@@ -121,5 +147,20 @@
 |**[0.9]**|
 |3D model based continous emotion recognition|
 |**RECHAZADOS**|
+| A Humanoid Robot as a Teaching assistant for primary education : muy viejo|
+| A Robot as a Teaching Assistant in an English Class: extremadamente viejo|
 | Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
-| Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience |
+| Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience|
+| Design of a Long-Distance-Controlled Robot System for Distance Education: viejo|
+| Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors: no sirve, porque es robotica movil|
+| Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education.: esta viejo|
+| Making Live Theatre with Multiple Robots as Actors: este no, porque dice muy poco|
+| My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment: esto no es lo que nos interesa|
+| Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class: muy viejo|
+| r-Learning Services for Elementary School Students with a Teaching Assistant Robot: viejo|
+| Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality: extremadamente viejo|
+| Robots and NEE Learning by playing with robots in an inclusive school setting: esto no es lo que nos interesa|
+| Teaching Assistant Robot, ROBOSEM, in English Class and Practical Issues for its Diffusion: 2011, viejo|
+| The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students: esto no porque es robotica movil|
+| Using Robot to Motivate Computational Thinking in High School Students: no nos interesa|
+| You Win I Lose Towards Adapting Robots Teaching Strategy: dice muy poco|
