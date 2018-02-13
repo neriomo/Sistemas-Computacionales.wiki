@@ -115,29 +115,15 @@ Articles by student.
 
 #### Miguelangel Regalado
 * A Humanoid Robot as a Teaching assistant for primary education
+* An investigation of the needs on educational robots
 * A Robot as a Teaching Assistant in an English Class
+* Child, Robot and Educational Material A Triadic Interaction
+* Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot
+* Cloud based low cost educational robot
+* Computational Vision Applied to The Monitoring of Mobile Robots in Educational Robotic Scenarios
 * Deploying Social Robots as Teaching Aid in Pre-school K2 Classes
 * Design of a Long-Distance-Controlled Robot System for Distance Education
 * Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education
-* Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors
-* Interactive Social Robots in Special Education.pdf
-* Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education
-* Making Live Theatre with Multiple Robots as Actors
-* My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment
-* Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class
-* Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality
-* Robots and NEE Learning by playing with robots in an inclusive school setting
-* Social Robot as an Assistive Tool in the Classroom
-* Teaching Assistant Robot ROBOSEM in English Class and Practical Issues for its Diffusion
-* The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students
-* Using Robot to Motivate Computational Thinking in High School Students
-* You Win I Lose Towards Adapting Robots Teaching Strategy
-* r-Learning Services for Elementary School Students with a Teaching Assistant Robot
-* An investigation of the needs on educational robots
-* Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot
-* Child, Robot and Educational Material A Triadic Interaction
-* Cloud based low cost educational robot
-* Computational Vision Applied to The Monitoring of Mobile Robots in Educational Robotic Scenarios
 * Development of Biologically Inspired Educational Robots Based on Gliding Locomotion
 * Donnie Robot: Towards an Accessible And Educational Robot for Visually Impaired People
 * Educational Outdoor Mobile Robot for Trash Pickup
@@ -146,16 +132,30 @@ Articles by student.
 * Effects of Collaborative Learning between Educational-Support Robots and Children who Potential Symptoms of a Development Disability
 * Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning
 * Fostering Science and Technology Interest in Chilean Children with Educational Robot Kits
+* Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors
 * Impact of Using an Educational Robot-Based?Learning System on Students Motivation in Elementary Education
 * Incorporating educational robots and visual programming environments in introductory programming courses
 * Integrating Arduino-based Educational Mobile Robots in ROS
+* Interactive Social Robots in Special Education.pdf
 * Introducing i-puck An Educational Mobile Robot
+* Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education
 * Long Term Effects of Educational Robots on a Grade 9 Girls Perceptions of Science and Math
+* Making Live Theatre with Multiple Robots as Actors
 * MiniDelta Educational Robot with Parallel Kinematic Structure
+* My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment
+* Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class
 * Preliminary Design of Interactive Visual Mobile Programming on Educational Robot ADROIT V1
+* r-Learning Services for Elementary School Students with a Teaching Assistant Robot
+* Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality
+* Robots and NEE Learning by playing with robots in an inclusive school setting
 * Secure handwriting using a robot arm for educational purpose
+* Social Robot as an Assistive Tool in the Classroom
 * Social Robots in Educational Institutions
 * Spiderino a low-cost robot for swarm research and educational purposes
+* Teaching Assistant Robot ROBOSEM in English Class and Practical Issues for its Diffusion
+* The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students
 * The Role that an Educational Robot Plays
+* Using Robot to Motivate Computational Thinking in High School Students
+* You Win I Lose Towards Adapting Robots Teaching Strategy
 
 ---
