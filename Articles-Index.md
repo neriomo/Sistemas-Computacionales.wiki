@@ -56,6 +56,7 @@
 | Educational Robots as Collaborative Learning Objects for Teaching Computer Science|
 | Educational Robots as Promotors of Cultural?Development|
 | Effects of Collaborative Learning between Educational-Support Robots and Children who Potential Symptoms of a Development Disability|
+| Effects of Robotic Companionship on Music Enjoyment and Agent Perception|
 | Emobie : A Robot Companion for Children with Anxiety|
 | Emotional Intelligence in Robots|
 | Emotional or Social How to Enhance Human Robot|
