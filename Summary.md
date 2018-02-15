@@ -91,6 +91,7 @@ Articles by student.
 * Analysis of Multi-party Human Interaction towards a Robot Mediator
 * Growing Growth Mindset with a Social Robot Peer
 * The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot
+* Effects of Robotic Companionship on Music Enjoyment and Agent Perception
 ---
 
 #### Jhonathan Abreu
