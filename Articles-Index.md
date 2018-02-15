@@ -18,6 +18,7 @@
 | A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
 | Assisted Robot Navigation based on Speech Recognition and Synthesis|
 | A Study for Assistant Robotic System using Motion Capture Method for Adapting to Human-robot Interface|
+| A Socially Interactive Robot using Social Skills in Physical Training |
 | Automatic detection of emotion valence on faces using consumer depth cameras|
 | Automatic emotion recognition in robot children interaction for ASD treatment|
 | A Web services based solution for the NAO Robot in Cloud Robotics environment|
