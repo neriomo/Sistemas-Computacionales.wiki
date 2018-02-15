@@ -92,6 +92,7 @@ Articles by student.
 * Growing Growth Mindset with a Social Robot Peer
 * The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot
 * Effects of Robotic Companionship on Music Enjoyment and Agent Perception
+* A Socially Interactive Robot using Social Skills in Physical Training
 ---
 
 #### Jhonathan Abreu
