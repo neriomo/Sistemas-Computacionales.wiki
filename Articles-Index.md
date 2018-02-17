@@ -50,7 +50,6 @@
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
-| Development of a Quadruped Robot with Redundant DOFs for High-degree of Functionality and Adaptation|
 | Development of Biologically Inspired Educational Robots Based on Gliding Locomotion|
 | Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
 | Donnie Robot: Towards an Accessible And Educational Robot for Visually Impaired People|
@@ -144,6 +143,7 @@
 | The Role that an Educational Robot Plays|
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
 | Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
+| Towards adaptive robots based on interaction traces: A user study |
 |**U**|
 | Using Robot to Motivate Computational Thinking in High School Students|
 |**W**|
@@ -158,6 +158,7 @@
 | Cloud-assisted Tracking Medical Mobile Robot for Indoor Elderly|
 | Cloud Robotics System for Telepresence enabling Mobility Impaired People to Enjoy the whole Museum Experience|
 | Design of a Long-Distance-Controlled Robot System for Distance Education: viejo|
+| Development of a Quadruped Robot with Redundant DOFs for High-degree of Functionality and Adaptation: robotica movil|
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors: no sirve, porque es robotica movil|
 | Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education.: esta viejo|
 | Making Live Theatre with Multiple Robots as Actors: este no, porque dice muy poco|
