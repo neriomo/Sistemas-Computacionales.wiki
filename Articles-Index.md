@@ -5,6 +5,7 @@
 | Adaptation of Robot Physical Behaviour to Human Fatigue in Human-Robot Co-Manipulation|
 | Adaptation to a humanoid robot in a collaborative joint task|
 | Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
+| Adaptive and Personalised Robots - Learning from Users Feedback|
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
 | A mixed bag of emotions: Model, Predict, and transfer emotions distributions|
