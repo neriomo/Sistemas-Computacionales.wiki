@@ -22,6 +22,7 @@
 | Automatic detection of emotion valence on faces using consumer depth cameras|
 | Automatic emotion recognition in robot children interaction for ASD treatment|
 | A Web services based solution for the NAO Robot in Cloud Robotics environment|
+| A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |**C**|
@@ -66,6 +67,7 @@
 | Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
+| Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities|
 |**F**|
 | Faces of Emotion Investigating Emotional Facial Expressions Towards|
 | Field Trial of Networked Social Robots in a Shopping Mall|
@@ -87,6 +89,8 @@
 | Interactive Social Robots in Special Education|
 | Introducing i-puck An Educational Mobile Robot|
 | Investigating the Real World Impact of Emotion Portrayal through|
+|**J**|
+| JACO Assistive Robotic Device: Empowering People With Disabilities Through Innovative Algorithms|
 |**K**|
 | Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education|
 |**L**|
