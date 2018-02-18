@@ -30,11 +30,7 @@
 | Child, Robot and Educational Material A Triadic Interaction|
 | Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot|
 | Cloud-assisted Humanoid Robotics for Affective Interaction|
-| Cloud-Based Robot Grasping with the Google Object Recognition Engine |
-| Cloud based low cost educational robot - IEEE-2013 |
-| Cloud based low cost educational robot|
 | Cloud Based VR System with Immersive Interfaces to Collect Multimodal Data in Human-Robot Interaction|
-| Cloud Robotics: Architecture, Challenges and Applications|
 | Cloud Robotics: A Software Architecture|
 | Co-Robotic Cane: A New Robotic Navigation Aid for the Visually Impaired|
 | Cognitive Architectures for Social Human-Robot Interaction|
@@ -142,7 +138,6 @@
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Role that an Educational Robot Plays|
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
-| Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
 | Towards adaptive robots based on interaction traces: A user study |
 | Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study|
 |**U**|
