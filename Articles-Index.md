@@ -144,6 +144,7 @@
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
 | Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring|
 | Towards adaptive robots based on interaction traces: A user study |
+| Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study|
 |**U**|
 | Using Robot to Motivate Computational Thinking in High School Students|
 |**W**|
