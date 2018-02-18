@@ -1,11 +1,9 @@
 Articles by student.
 
 #### Carlos Santiago
-* Cloud based low cost educational robot - IEEE-2013
-* Cloud-Based Robot Grasping with the Google Object Recognition Engine
-* Cloud Robotics: Architecture, Challenges and Applications
+
 * Cloud Robotics: A Software Architecture
-* Towards A ROS-Based Autonomous Cloud Robotics Platform for Data Center Monitoring
+* Cloud based low cost educational robot - IEEE-2013
 ---
 
 #### David Acosta
