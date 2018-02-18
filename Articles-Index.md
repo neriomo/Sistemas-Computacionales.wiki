@@ -146,6 +146,7 @@
 | Towards adaptive robots based on interaction traces: A user study |
 | Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study|
 |**U**|
+| Using natural language processing (NLP) for designing socially intelligent robots|
 | Using Robot to Motivate Computational Thinking in High School Students|
 |**W**|
 | Who Should Robots Adapt to within a Multi-Party Interaction in a Public Space|
