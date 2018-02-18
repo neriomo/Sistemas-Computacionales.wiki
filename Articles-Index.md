@@ -26,6 +26,7 @@
 | A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
 |**B**|
 |Bimodal information analysis for emotion recognition|
+|Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
 |**C**|
 | Child, Robot and Educational Material A Triadic Interaction|
 | Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot|
@@ -64,6 +65,7 @@
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
 | Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities|
+|Etho-robotics: What kind kind of behaviour can we learn learn from the animals|
 |**F**|
 | Faces of Emotion Investigating Emotional Facial Expressions Towards|
 | Field Trial of Networked Social Robots in a Shopping Mall|
@@ -75,6 +77,8 @@
 | Human capacitites for emotion recognition and their implications for computer vision|
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
+| How Different Types of Animal Robots Differently Influence Elder and Younger Peoples Mental States|
+| Humans attribute emotions to a robot that shows simple behavioural patterns borrowed from dog behaviour|
 |**I**|
 | Impact of Using an Educational Robot-Based?Learning System on Students Motivation in Elementary Education|
 | Improving Human-Human Collaboration Between Children With a Social Robot|
@@ -99,6 +103,8 @@
 | Multimodal emotion recognition using deep learning architectures|
 |Multimodal spontaneous emotion corpus for human behavior analysis|
 | My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment|
+|**O**|
+|On the utilization of social animals as a model for social robotics|
 |**P**|
 | Personalized Robot Emotion Representation through Retrieval of Memories|
 | Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
@@ -127,6 +133,7 @@
 | Social Robots in Educational Institutions|
 | Sparse coding trees with applications to emotion classification|
 | Spiderino a low-cost robot for swarm research and educational purposes|
+| Social behaviours in dog-owner interactions can serve as a model for designing social robots|
 |**T**|
 | Teaching Assistant Robot ROBOSEM in English Class and Practical Issues for its Diffusion|
 | Teaching Emotion Expressions to a Human|
@@ -143,8 +150,10 @@
 |**U**|
 | Using natural language processing (NLP) for designing socially intelligent robots|
 | Using Robot to Motivate Computational Thinking in High School Students|
+| Using Robots to Understand Animal Cognition|
 |**W**|
 | Who Should Robots Adapt to within a Multi-Party Interaction in a Public Space|
+| Why is a dog-behaviour-inspired social robot not a doggy-robot|
 |**Y**|
 | You Win I Lose Towards Adapting Robots Teaching Strategy|
 |**[0.9]**|
