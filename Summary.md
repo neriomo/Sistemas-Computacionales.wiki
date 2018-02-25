@@ -99,6 +99,8 @@ Articles by student.
 * The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot
 * Effects of Robotic Companionship on Music Enjoyment and Agent Perception
 * A Socially Interactive Robot using Social Skills in Physical Training
+* Empathy between Human and Robot?
+* A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders
 ---
 
 #### Jhonathan Abreu
