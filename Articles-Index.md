@@ -24,6 +24,7 @@
 | Automatic emotion recognition in robot children interaction for ASD treatment|
 | A Web services based solution for the NAO Robot in Cloud Robotics environment|
 | A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
+| A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders|
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
@@ -65,7 +66,8 @@
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
 | Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities|
-|Etho-robotics: What kind kind of behaviour can we learn learn from the animals|
+| Etho-robotics: What kind kind of behaviour can we learn learn from the animals|
+| Empathy between Human and Robot?|
 |**F**|
 | Faces of Emotion Investigating Emotional Facial Expressions Towards|
 | Field Trial of Networked Social Robots in a Shopping Mall|
