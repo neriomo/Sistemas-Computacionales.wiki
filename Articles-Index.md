@@ -58,7 +58,6 @@
 | Effects of Collaborative Learning between Educational-Support Robots and Children who Potential Symptoms of a Development Disability|
 | Effects of Robotic Companionship on Music Enjoyment and Agent Perception|
 | Emobie : A Robot Companion for Children with Anxiety|
-| Emotional Intelligence in Robots|
 | Emotional or Social How to Enhance Human Robot|
 | Emotion recognition in context|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
@@ -100,7 +99,6 @@
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
 | MiniDelta Educational Robot with Parallel Kinematic Structure|
-| Mirroring Emotion System On line Synthesizing|
 | Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress|
 | Multimodal emotion recognition using deep learning architectures|
 |Multimodal spontaneous emotion corpus for human behavior analysis|
