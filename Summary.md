@@ -52,6 +52,7 @@ Articles by student.
 * Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot
 * Faces of Emotion Investigating Emotional Facial Expressions Towards
 * Investigating the Real World Impact of Emotion Portrayal through
+* ISR RobotHead Robotic Head with LCD based Emotional Expressiveness
 * Personalized Robot Emotion Representation through Retrieval of Memories
 * Teaching Emotion Expressions to a Human
 * The Expression of Mental States in a Humanoid Robot
