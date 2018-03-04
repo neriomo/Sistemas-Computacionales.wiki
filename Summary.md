@@ -101,7 +101,6 @@ Articles by student.
 * Empathy between Human and Robot?
 * A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders
 * Child’s Culture-related Experiences with a Social Robot at Diabetes Camps
-* Human-humanoid robot social interaction: Laughter
 ---
 
 #### Jhonathan Abreu
