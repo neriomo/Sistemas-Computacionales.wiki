@@ -50,6 +50,7 @@
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
+| Development and evaluation of a social robot platform for therapy in autism|
 | Development of Biologically Inspired Educational Robots Based on Gliding Locomotion|
 | Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
 | Diseño preliminar de interfaces de realidad aumentada robot asistencial asibot|
