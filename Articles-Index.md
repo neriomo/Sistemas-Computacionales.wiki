@@ -91,6 +91,7 @@
 | Interactive Social Robots in Special Education|
 | Introducing i-puck An Educational Mobile Robot|
 | Investigating the Real World Impact of Emotion Portrayal through|
+| ISR RobotHead Robotic Head with LCD based Emotional Expressiveness|
 |**J**|
 | JACO Assistive Robotic Device: Empowering People With Disabilities Through Innovative Algorithms|
 |**K**|
