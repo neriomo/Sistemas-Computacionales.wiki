@@ -52,6 +52,7 @@
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
 | Development of Biologically Inspired Educational Robots Based on Gliding Locomotion|
 | Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
+| Diseño preliminar de interfaces de realidad aumentada robot asistencial asibot|
 | Donnie Robot: Towards an Accessible And Educational Robot for Visually Impaired People|
 |**E**|
 | Educational Outdoor Mobile Robot for Trash Pickup|
@@ -63,6 +64,7 @@
 | Emotional or Social How to Enhance Human Robot|
 | Emotion recognition in context|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
+| Evaluating Older Adults Interation with a Mobile Assistive Robot|
 | Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
@@ -125,6 +127,7 @@
 | Robot Social Skills for Enhancing Social Interaction in Physical Training|
 | ROSBOT: A Low-Cost Autonomous Social Robot|
 | Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
+| Robot Therapy for Prevention of Dementia at Home|
 |**S**|
 | Secure handwriting using a robot arm for educational purpose|
 | Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|
@@ -148,6 +151,7 @@
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Role that an Educational Robot Plays|
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
+| The little robot that could ... maybe|
 | Towards adaptive robots based on interaction traces: A user study |
 | Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study|
 |**U**|
