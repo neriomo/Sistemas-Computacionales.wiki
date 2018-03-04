@@ -42,6 +42,7 @@
 | Control Architecture Design for Intelligent Robot Assisted Intervention for Children with Autism|
 | CoWoOZ - A cloud-based teleoperation platform for social robotics|
 | CRALA: Towards A Domain Specific Language of Architecture-Centric Cloud Robotics|
+| Child’s Culture-related Experiences with a Social Robot at Diabetes Camps|
 |**D**|
 | Deep spacio-temporal features for multimodal emotion recognition|
 | Deploying Social Robots as Teaching Aid in Pre-school K2 Classes|
