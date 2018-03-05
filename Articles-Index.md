@@ -106,6 +106,7 @@
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
 | MiniDelta Educational Robot with Parallel Kinematic Structure|
+| MIRob: An Intelligent Service Robot that Learns from Interactive Discussions while Handling Uncertain Information in User Instructions|
 | Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress|
 | Multimodal emotion recognition using deep learning architectures|
 |Multimodal spontaneous emotion corpus for human behavior analysis|
