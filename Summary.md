@@ -133,6 +133,7 @@ Articles by student.
 * *Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments*
 * Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction
 * Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction
+* MIRob: An Intelligent Service Robot that Learns from Interactive Discussions while Handling Uncertain Information in User Instructions
 * ~~Reference Adaptation for Robots in Physical Interactions With Unknown Environments~~
 * Towards adaptive robots based on interaction traces: A user study
 * Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study
