@@ -16,6 +16,15 @@ Articles by student.
 
 #### David Acosta
 ---
+| Artículo | Enlace |
+| ------ | ------ |
+| Artículo 1 | http://ieeexplore.ieee.org/document/4018870/ |
+| Artículo 2 | https://www.hondarandd.jp/point.php?pid=305&lang=en |
+| Artículo 3 | https://www.sciencedirect.com/science/article/pii/S246806721730038X |
+| Artículo 4 | https://www.researchgate.net/publication/235822090_Exploring_the_Natural_Reaction_of_Young_and_Aged_Person_with_Telenoid_in_a_Real_World |
+| Artículo 5 |https://www.researchgate.net/publication/322986103_SEAI_Social_Emotional_Artificial_Intelligence_Based_on_Damasio's_Theory_of_Mind |
+
+
 
 #### Juan Vivas
 * Cloud-assisted Humanoid Robotics for Affective Interaction
@@ -48,12 +57,11 @@ Articles by student.
 #### Kenia Vergara
 * A Model for an Emotional Respondent Robot
 * Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities
-* Emotional Intelligence in Robots
 * Emotional or Social How to Enhance Human Robot
 * Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot
 * Faces of Emotion Investigating Emotional Facial Expressions Towards
 * Investigating the Real World Impact of Emotion Portrayal through
-* Mirroring Emotion System On line Synthesizing
+* ISR RobotHead Robotic Head with LCD based Emotional Expressiveness
 * Personalized Robot Emotion Representation through Retrieval of Memories
 * Teaching Emotion Expressions to a Human
 * The Expression of Mental States in a Humanoid Robot
@@ -97,6 +105,7 @@ Articles by student.
 * A Socially Interactive Robot using Social Skills in Physical Training
 * Empathy between Human and Robot?
 * A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders
+* Child’s Culture-related Experiences with a Social Robot at Diabetes Camps
 ---
 
 #### Jhonathan Abreu
@@ -106,6 +115,7 @@ Articles by student.
 * JACO Assistive Robotic Device: Empowering People With Disabilities Through Innovative Algorithms
 * A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability
 * Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities
+* A Friendly Mobile Entertainment Robot for Disabled Children
 ---
 
 #### Jesús García
@@ -119,6 +129,7 @@ Articles by student.
 * *Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments*
 * Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction
 * Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction
+* MIRob: An Intelligent Service Robot that Learns from Interactive Discussions while Handling Uncertain Information in User Instructions
 * ~~Reference Adaptation for Robots in Physical Interactions With Unknown Environments~~
 * Towards adaptive robots based on interaction traces: A user study
 * Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study
@@ -172,3 +183,16 @@ Articles by student.
 * You Win I Lose Towards Adapting Robots Teaching Strategy
 
 ---
+
+
+
+### Keyli Gonzalez S
+* Diseño preliminar de interfaces de realidad aumentada robot asistencial asibot  (3)
+* Development and evaluation of a social robot platform for therapy in autism
+* Estudios de Escenarios de Uso para robot social asistencial para enfermos de Alzheimer
+* Evaluating Older Adults Interation with a Mobile Assistive Robot (1)
+* Huggable Social Robot Probo for Social Story Telling for Robot Assisted Therapy with ASD Children (5)
+* Interfaz Humano Computador Aplicada en Robotica de Asistencia
+* Robot Therapy for Prevention of Dementia at Home    (2)
+* The little robot that could ... maybe (4)
+

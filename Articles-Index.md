@@ -24,6 +24,7 @@
 | A Web services based solution for the NAO Robot in Cloud Robotics environment|
 | A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
 | A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders|
+| A Friendly Mobile Entertainment Robot for Disabled Children|
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
@@ -40,6 +41,7 @@
 | Control Architecture Design for Intelligent Robot Assisted Intervention for Children with Autism|
 | CoWoOZ - A cloud-based teleoperation platform for social robotics|
 | CRALA: Towards A Domain Specific Language of Architecture-Centric Cloud Robotics|
+| Child’s Culture-related Experiences with a Social Robot at Diabetes Camps|
 |**D**|
 | Deep spacio-temporal features for multimodal emotion recognition|
 | Deploying Social Robots as Teaching Aid in Pre-school K2 Classes|
@@ -47,7 +49,10 @@
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
+| Development and evaluation of a social robot platform for therapy in autism|
 | Development of Biologically Inspired Educational Robots Based on Gliding Locomotion|
+| Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
+| Diseño preliminar de interfaces de realidad aumentada robot asistencial asibot|
 | Donnie Robot: Towards an Accessible And Educational Robot for Visually Impaired People|
 |**E**|
 | Educational Outdoor Mobile Robot for Trash Pickup|
@@ -56,11 +61,11 @@
 | Effects of Collaborative Learning between Educational-Support Robots and Children who Potential Symptoms of a Development Disability|
 | Effects of Robotic Companionship on Music Enjoyment and Agent Perception|
 | Emobie : A Robot Companion for Children with Anxiety|
-| Emotional Intelligence in Robots|
 | Emotional or Social How to Enhance Human Robot|
 | Emotion recognition in context|
 | Emotion Recognition basedon Heart Rate and Skin Conductance|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
+| Evaluating Older Adults Interation with a Mobile Assistive Robot|
 | Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
@@ -75,6 +80,11 @@
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
 | Growing Growth Mindset with a Social Robot Peer|
 |**H**|
+<<<<<<< HEAD
+=======
+| The Huggable Social Robot Probo for Social Story Telling for Robot Assisted Therapy with ASD Children|
+| Human capacitites for emotion recognition and their implications for computer vision|
+>>>>>>> 45ae97860b67beb5d001ece54bc0c61be8b1ca08
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
 | How Different Types of Animal Robots Differently Influence Elder and Younger Peoples Mental States|
@@ -88,6 +98,7 @@
 | Interactive Social Robots in Special Education|
 | Introducing i-puck An Educational Mobile Robot|
 | Investigating the Real World Impact of Emotion Portrayal through|
+| ISR RobotHead Robotic Head with LCD based Emotional Expressiveness|
 |**J**|
 | JACO Assistive Robotic Device: Empowering People With Disabilities Through Innovative Algorithms|
 |**K**|
@@ -97,7 +108,7 @@
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
 | MiniDelta Educational Robot with Parallel Kinematic Structure|
-| Mirroring Emotion System On line Synthesizing|
+| MIRob: An Intelligent Service Robot that Learns from Interactive Discussions while Handling Uncertain Information in User Instructions|
 | Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress|
 | Multimodal emotion recognition using deep learning architectures|
 |Multimodal spontaneous emotion corpus for human behavior analysis|
@@ -121,6 +132,7 @@
 | Robot Social Skills for Enhancing Social Interaction in Physical Training|
 | ROSBOT: A Low-Cost Autonomous Social Robot|
 | Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
+| Robot Therapy for Prevention of Dementia at Home|
 |**S**|
 | Secure handwriting using a robot arm for educational purpose|
 | Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|
@@ -142,6 +154,7 @@
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Role that an Educational Robot Plays|
 | The Use of Socially Assistive Robots in the Design of Intelligent Cognitive Therapies for People with Dementia|
+| The little robot that could ... maybe|
 | Towards adaptive robots based on interaction traces: A user study |
 | Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study|
 |**U**|
