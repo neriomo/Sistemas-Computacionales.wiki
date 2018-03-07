@@ -6,9 +6,9 @@
 | Adaptation to a humanoid robot in a collaborative joint task|
 | Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
 | Adaptive and Personalised Robots - Learning from Users Feedback|
+| Affective Touch in human-robot interaction: Conveying Emotion to the Nao Robot|
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
-| A mixed bag of emotions: Model, Predict, and transfer emotions distributions|
 | A Model for an Emotional Respondent Robot
 | Analysis of Multi-party Human Interaction towards a Robot Mediator|
 | An Architecture for Emotional and Context-Aware Associative Learning for Robot Companions|
@@ -20,7 +20,6 @@
 | Assisted Robot Navigation based on Speech Recognition and Synthesis|
 | A Study for Assistant Robotic System using Motion Capture Method for Adapting to Human-robot Interface|
 | A Socially Interactive Robot using Social Skills in Physical Training |
-| Automatic detection of emotion valence on faces using consumer depth cameras|
 | Automatic emotion recognition in robot children interaction for ASD treatment|
 | A Web services based solution for the NAO Robot in Cloud Robotics environment|
 | A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
@@ -49,7 +48,6 @@
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
 | Developing and Benchmarking Show & Tell Robotic Puppet for Preschool Education|
 | Development of Biologically Inspired Educational Robots Based on Gliding Locomotion|
-| Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
 | Donnie Robot: Towards an Accessible And Educational Robot for Visually Impaired People|
 |**E**|
 | Educational Outdoor Mobile Robot for Trash Pickup|
@@ -61,6 +59,7 @@
 | Emotional Intelligence in Robots|
 | Emotional or Social How to Enhance Human Robot|
 | Emotion recognition in context|
+| Emotion Recognition basedon Heart Rate and Skin Conductance|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
 | Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
@@ -76,7 +75,6 @@
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
 | Growing Growth Mindset with a Social Robot Peer|
 |**H**|
-| Human capacitites for emotion recognition and their implications for computer vision|
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
 | How Different Types of Animal Robots Differently Influence Elder and Younger Peoples Mental States|
@@ -87,7 +85,6 @@
 | Incorporating educational robots and visual programming environments in introductory programming courses|
 | Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction|
 | Integrating Arduino-based Educational Mobile Robots in ROS|
-| Integrating geometric and textual features for facial emotion classification using SVM frameworks|
 | Interactive Social Robots in Special Education|
 | Introducing i-puck An Educational Mobile Robot|
 | Investigating the Real World Impact of Emotion Portrayal through|
@@ -133,7 +130,6 @@
 | Social Media Intermediation Robot for Elderly People using External Cloud-based Services|
 | Social Robot as an Assistive Tool in the Classroom|
 | Social Robots in Educational Institutions|
-| Sparse coding trees with applications to emotion classification|
 | Spiderino a low-cost robot for swarm research and educational purposes|
 | Social behaviours in dog-owner interactions can serve as a model for designing social robots|
 |**T**|
@@ -142,7 +138,6 @@
 | Technique for automatic emotion recognition by body gestures analysis|
 | The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students|
 | The Expression of Mental States in a Humanoid Robot|
-| The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression|
 | The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot|
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Role that an Educational Robot Plays|
@@ -159,7 +154,7 @@
 |**Y**|
 | You Win I Lose Towards Adapting Robots Teaching Strategy|
 |**[0.9]**|
-|3D model based continous emotion recognition|
+
 |**RECHAZADOS**|
 | A Humanoid Robot as a Teaching assistant for primary education : muy viejo|
 | A Robot as a Teaching Assistant in an English Class: extremadamente viejo|

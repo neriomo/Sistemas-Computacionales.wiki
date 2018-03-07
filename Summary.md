@@ -74,21 +74,17 @@ Articles by student.
 ---
 
 #### Nerio Moran
-* The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression
+* Affective Touch in human-robot interaction: Conveying Emotion to the Nao Robot
+* Emotion recognition in context
 * Technique for automatic emotion recognition by body gestures analysis
-* Sparse coding trees with applications to emotion classification
+* Automatic emotion recognition in robot children interaction for ASD treatment
+* Emotion Recognition based on Heart Rate and Skin Conductance
+================================================================================
 * Multimodal spontaneous emotion corpus for human behavior analysis!
 * Multimodal emotion recognition using deep learning architectures
-* Integrating geometric and textual features for facial emotion classification using SVM frameworks
-* Human capacitites for emotion recognition and their implications for computer vision
-* Emotion recognition in context
-* Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks
 * Deep spacio-temporal features for multimodal emotion recognition
 * Bimodal information analysis for emotion recognition
-* Automatic emotion recognition in robot children interaction for ASD treatment
-* Automatic detection of emotion valence on faces using consumer depth cameras
-* A mixed bag of emotions: Model, Predict, and transfer emotions distributions
-* 3D model based continous emotion recognition
+
 ---
 
 #### Alvaro Araujo
