@@ -80,11 +80,8 @@
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
 | Growing Growth Mindset with a Social Robot Peer|
 |**H**|
-<<<<<<< HEAD
-=======
 | The Huggable Social Robot Probo for Social Story Telling for Robot Assisted Therapy with ASD Children|
 | Human capacitites for emotion recognition and their implications for computer vision|
->>>>>>> 45ae97860b67beb5d001ece54bc0c61be8b1ca08
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
 | How Different Types of Animal Robots Differently Influence Elder and Younger Peoples Mental States|
