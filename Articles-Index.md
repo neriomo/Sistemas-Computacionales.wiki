@@ -142,6 +142,7 @@
 | Social Media Intermediation Robot for Elderly People using External Cloud-based Services|
 | Social Robot as an Assistive Tool in the Classroom|
 | Social Robots in Educational Institutions|
+| Speech emotion recognition in emotional feedback for Human-Robot Interaction|
 | Spiderino a low-cost robot for swarm research and educational purposes|
 | Social behaviours in dog-owner interactions can serve as a model for designing social robots|
 |**T**|

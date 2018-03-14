@@ -86,6 +86,7 @@ Articles by student.
 * Emotion recognition in context
 * Technique for automatic emotion recognition by body gestures analysis
 * Automatic emotion recognition in robot children interaction for ASD treatment
+* Speech emotion recognition in emotional feedback for Human-Robot Interaction
 * Emotion Recognition based on Heart Rate and Skin Conductance
 ================================================================================
 * Multimodal spontaneous emotion corpus for human behavior analysis!
