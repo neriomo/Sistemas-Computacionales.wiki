@@ -88,6 +88,7 @@ Articles by student.
 * Automatic emotion recognition in robot children interaction for ASD treatment
 * Speech emotion recognition in emotional feedback for Human-Robot Interaction
 * Emotion Recognition based on Heart Rate and Skin Conductance
+* Emotion Detection and Regulation from Personal Assistant Robot in Smart Environment
 ================================================================================
 * Multimodal spontaneous emotion corpus for human behavior analysis!
 * Multimodal emotion recognition using deep learning architectures

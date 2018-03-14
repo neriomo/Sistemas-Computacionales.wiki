@@ -62,6 +62,7 @@
 | Effects of Robotic Companionship on Music Enjoyment and Agent Perception|
 | Emobie : A Robot Companion for Children with Anxiety|
 | Emotional or Social How to Enhance Human Robot|
+| Emotion Detection and Regulation from Personal Assistant Robot in Smart Environment|
 | Emotion recognition in context|
 | Emotion Recognition basedon Heart Rate and Skin Conductance|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
