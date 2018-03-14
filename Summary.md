@@ -173,6 +173,7 @@ Articles by student.
 * r-Learning Services for Elementary School Students with a Teaching Assistant Robot
 * Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality
 * Robots and NEE Learning by playing with robots in an inclusive school setting
+* Robots Educate in Style The Effect of Context and Non verbal Behaviour on Childrens Perceptions of Warmth and Competence
 * Secure handwriting using a robot arm for educational purpose
 * Social Robot as an Assistive Tool in the Classroom
 * Social Robots in Educational Institutions
