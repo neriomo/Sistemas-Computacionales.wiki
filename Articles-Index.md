@@ -80,11 +80,8 @@
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
 | Growing Growth Mindset with a Social Robot Peer|
 |**H**|
-<<<<<<< HEAD
-=======
 | The Huggable Social Robot Probo for Social Story Telling for Robot Assisted Therapy with ASD Children|
 | Human capacitites for emotion recognition and their implications for computer vision|
->>>>>>> 45ae97860b67beb5d001ece54bc0c61be8b1ca08
 | Human Creativity Can be Facilitated Through Interacting With a Social Robot|
 | Human-humanoid robot social interaction: Laughter|
 | How Different Types of Animal Robots Differently Influence Elder and Younger Peoples Mental States|
@@ -128,11 +125,13 @@
 | RoboParrot 2.0: A Multi-Purpose Social Robot|
 | Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality|
 | Robots and NEE Learning by playing with robots in an inclusive school setting|
+| Robots Educate in Style The Effect of Context and Non verbal Behaviour on Childrens Perceptions of Warmth and Competence|
 | Robots for Humanity: Using Assistive Robots to Empower People with Disabilities|
 | Robot Social Skills for Enhancing Social Interaction in Physical Training|
 | ROSBOT: A Low-Cost Autonomous Social Robot|
 | Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
 | Robot Therapy for Prevention of Dementia at Home|
+| Robotic assistant for support in speech therapy for children with cerebral palsy|
 |**S**|
 | Secure handwriting using a robot arm for educational purpose|
 | Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|

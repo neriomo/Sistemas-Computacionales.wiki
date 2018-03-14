@@ -117,6 +117,7 @@ Articles by student.
 * A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability
 * Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities
 * A Friendly Mobile Entertainment Robot for Disabled Children
+* Robotic assistant for support in speech therapy for children with cerebral palsy
 ---
 
 #### Jesús García
@@ -173,6 +174,7 @@ Articles by student.
 * r-Learning Services for Elementary School Students with a Teaching Assistant Robot
 * Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality
 * Robots and NEE Learning by playing with robots in an inclusive school setting
+* Robots Educate in Style The Effect of Context and Non verbal Behaviour on Childrens Perceptions of Warmth and Competence
 * Secure handwriting using a robot arm for educational purpose
 * Social Robot as an Assistive Tool in the Classroom
 * Social Robots in Educational Institutions
