@@ -125,6 +125,7 @@
 | RoboParrot 2.0: A Multi-Purpose Social Robot|
 | Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality|
 | Robots and NEE Learning by playing with robots in an inclusive school setting|
+| Robots Educate in Style The Effect of Context and Non verbal Behaviour on Childrens Perceptions of Warmth and Competence|
 | Robots for Humanity: Using Assistive Robots to Empower People with Disabilities|
 | Robot Social Skills for Enhancing Social Interaction in Physical Training|
 | ROSBOT: A Low-Cost Autonomous Social Robot|
