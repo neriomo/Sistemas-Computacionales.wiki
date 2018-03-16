@@ -133,6 +133,7 @@
 | Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
 | Robot Therapy for Prevention of Dementia at Home|
 | Robotic assistant for support in speech therapy for children with cerebral palsy|
+| Robot companion for domestic health assistance: Implementation, test and case study under everyday conditions in private apartments|
 |**S**|
 | Secure handwriting using a robot arm for educational purpose|
 | Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|
