@@ -135,6 +135,7 @@
 | Robotic assistant for support in speech therapy for children with cerebral palsy|
 | Robot companion for domestic health assistance: Implementation, test and case study under everyday conditions in private apartments|
 | REACH robot: Motion capture-based robotic interfaces to enhance engagement and adherence in pediatric rehabilitation|
+| Robot Behavior Adaptation for Human-Robot Interaction based on Policy Gradient Reinforcement Learning |
 |**S**|
 | Secure handwriting using a robot arm for educational purpose|
 | Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|
