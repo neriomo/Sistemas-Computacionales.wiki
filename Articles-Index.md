@@ -25,6 +25,7 @@
 | A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
 | A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders|
 | A Friendly Mobile Entertainment Robot for Disabled Children|
+| A Feasibility Study Evaluating the Emotionally Expressive Robot SAM|
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
