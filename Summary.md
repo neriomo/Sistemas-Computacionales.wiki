@@ -59,6 +59,7 @@ Lista de Artículos Subidos
 ---
 
 #### Kenia Vergara
+* A Feasibility Study Evaluating the Emotionally Expressive Robot SAM
 * A Model for an Emotional Respondent Robot
 * Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities
 * Emotional or Social How to Enhance Human Robot
