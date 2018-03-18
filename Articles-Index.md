@@ -133,6 +133,7 @@
 | ROSBOT: A Low-Cost Autonomous Social Robot|
 | Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
 | Robot Therapy for Prevention of Dementia at Home|
+| Robot socialmente asistencial y de interacción |
 | Robotic assistant for support in speech therapy for children with cerebral palsy|
 | Robot companion for domestic health assistance: Implementation, test and case study under everyday conditions in private apartments|
 | REACH robot: Motion capture-based robotic interfaces to enhance engagement and adherence in pediatric rehabilitation|
