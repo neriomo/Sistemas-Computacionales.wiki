@@ -56,6 +56,7 @@ Lista de Artículos Subidos
 * Control Architecture Design for Intelligent Robot Assisted Intervention for Children with Autism
 * Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress
 * Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans
+* Design and development of the social humanoid robot named Ribo
 ---
 
 #### Kenia Vergara
