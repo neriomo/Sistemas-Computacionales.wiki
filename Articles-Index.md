@@ -69,6 +69,7 @@
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
 | Evaluating Older Adults Interation with a Mobile Assistive Robot|
 | Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
+| Evolucion de la robotica y nuevas tendencias
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
 | Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities|
@@ -156,6 +157,7 @@
 | Technique for automatic emotion recognition by body gestures analysis|
 | The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students|
 | The Expression of Mental States in a Humanoid Robot|
+| The Evaluation of Different Roles For Domestic Social Robots|
 | The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot|
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Role that an Educational Robot Plays|
