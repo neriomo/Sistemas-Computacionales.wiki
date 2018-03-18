@@ -210,5 +210,4 @@ Lista de Artículos Subidos
 * Robot socialmente asistencial y de interacción (7)
 * The Evaluation of Different Roles For Domestic Social Robots
 * Evolucion de la robotica y nuevas tendencias
-* Emobie TM-Arobot Companion for Children with Anxiety
 
