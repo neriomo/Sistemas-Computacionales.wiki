@@ -46,6 +46,7 @@
 |**D**|
 | Deep spacio-temporal features for multimodal emotion recognition|
 | Deploying Social Robots as Teaching Aid in Pre-school K2 Classes|
+|Design and development of the social humanoid robot named Ribo|
 | Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities|
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
