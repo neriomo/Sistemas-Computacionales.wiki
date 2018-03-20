@@ -24,9 +24,7 @@ Articles by student.
   - Artículo 6. (Design and development of edgar - a telepresence humanoid for robot-mediated communication and social applications).
   - Artículo 7. (SEAI: Social Emotional Artificial Intelligence Based on Damasio’s Theory of Mind).
 
-### Artículos
-
-Lista de Artículos Subidos
+Enlaces de Artículos Subidos
 
 | Artículo | Enlace |
 | ------ | ------ |
