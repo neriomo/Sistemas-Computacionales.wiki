@@ -16,15 +16,25 @@ Articles by student.
 
 #### David Acosta
 ---
+  - Artículo 1. (Maggie: A Robotic Platform for Human-Robot Social Interaction).
+  - Artículo 2. (Development of New ASIMO - Realization of Autonomous Machine -).
+  - Artículo 3. (Shybo. An open-source low-anthromorphic robot for children).
+  - Artículo 4. (Exploring the Natural Reaction of Young and Aged Person with Telenoid in a Real World).
+  - Artículo 5. (MeBot a robotic platform for socially embodied presence).
+  - Artículo 6. (Design and development of edgar - a telepresence humanoid for robot-mediated communication and social applications).
+  - Artículo 7. (SEAI: Social Emotional Artificial Intelligence Based on Damasio’s Theory of Mind).
+
+Enlaces de Artículos Subidos
+
 | Artículo | Enlace |
 | ------ | ------ |
 | Artículo 1 | http://ieeexplore.ieee.org/document/4018870/ |
 | Artículo 2 | https://www.hondarandd.jp/point.php?pid=305&lang=en |
 | Artículo 3 | https://www.sciencedirect.com/science/article/pii/S246806721730038X |
 | Artículo 4 | https://www.researchgate.net/publication/235822090_Exploring_the_Natural_Reaction_of_Young_and_Aged_Person_with_Telenoid_in_a_Real_World |
-| Artículo 5 |https://www.researchgate.net/publication/322986103_SEAI_Social_Emotional_Artificial_Intelligence_Based_on_Damasio's_Theory_of_Mind |
-
-
+| Artículo 5 |http://robotic.media.mit.edu/wp-content/uploads/sites/14/2015/01/Sigi-HRI-10.pdf |
+| Artículo 6 |https://www.semanticscholar.org/paper/Design-and-development-of-edgar-a-telepresence-for-Ching-Yue/6c11a1203145c096bad2cf52929a35d17bdedf05 |
+| Artículo 7 |[https://www.researchgate.net/publication/322986103_SEAI_Social_Emotional_Artificial_Intelligence_Based_on_Damasio's_Theory_of_Mind] |
 
 #### Juan Vivas
 * Cloud-assisted Humanoid Robotics for Affective Interaction
@@ -52,9 +62,11 @@ Articles by student.
 * Control Architecture Design for Intelligent Robot Assisted Intervention for Children with Autism
 * Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress
 * Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans
+* Design and development of the social humanoid robot named Ribo
 ---
 
 #### Kenia Vergara
+* A Feasibility Study Evaluating the Emotionally Expressive Robot SAM
 * A Model for an Emotional Respondent Robot
 * Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities
 * Emotional or Social How to Enhance Human Robot
@@ -120,6 +132,8 @@ Articles by student.
 * Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities
 * A Friendly Mobile Entertainment Robot for Disabled Children
 * Robotic assistant for support in speech therapy for children with cerebral palsy
+* Robot companion for domestic health assistance: Implementation, test and case study under everyday conditions in private apartments
+* REACH robot: Motion capture-based robotic interfaces to enhance engagement and adherence in pediatric rehabilitation
 ---
 
 #### Jesús García
@@ -135,6 +149,7 @@ Articles by student.
 * Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction
 * MIRob: An Intelligent Service Robot that Learns from Interactive Discussions while Handling Uncertain Information in User Instructions
 * ~~Reference Adaptation for Robots in Physical Interactions With Unknown Environments~~
+* Robot Behavior Adaptation for Human-Robot Interaction based on Policy Gradient Reinforcement Learning
 * Towards adaptive robots based on interaction traces: A user study
 * Towards a user-adaptive context-aware robotic walker with a pathological gait assessment system: First experimental study
 * Using natural language processing (NLP) for designing socially intelligent robots
@@ -194,10 +209,13 @@ Articles by student.
 ### Keyli Gonzalez S
 * Diseño preliminar de interfaces de realidad aumentada robot asistencial asibot  (3)
 * Development and evaluation of a social robot platform for therapy in autism
-* Estudios de Escenarios de Uso para robot social asistencial para enfermos de Alzheimer
+* Estudios de Escenarios de Uso para robot social asistencial para enfermos de Alzheimer (6)
 * Evaluating Older Adults Interation with a Mobile Assistive Robot (1)
 * Huggable Social Robot Probo for Social Story Telling for Robot Assisted Therapy with ASD Children (5)
 * Interfaz Humano Computador Aplicada en Robotica de Asistencia
 * Robot Therapy for Prevention of Dementia at Home    (2)
 * The little robot that could ... maybe (4)
+* Robot socialmente asistencial y de interacción (7)
+* The Evaluation of Different Roles For Domestic Social Robots
+* Evolucion de la robotica y nuevas tendencias
 

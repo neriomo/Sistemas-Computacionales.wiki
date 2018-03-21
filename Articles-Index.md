@@ -25,6 +25,7 @@
 | A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
 | A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders|
 | A Friendly Mobile Entertainment Robot for Disabled Children|
+| A Feasibility Study Evaluating the Emotionally Expressive Robot SAM|
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
@@ -45,6 +46,7 @@
 |**D**|
 | Deep spacio-temporal features for multimodal emotion recognition|
 | Deploying Social Robots as Teaching Aid in Pre-school K2 Classes|
+|Design and development of the social humanoid robot named Ribo|
 | Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities|
 | Design of a Cloud Robotics Visual Platform|
 | Design of a Long-Distance-Controlled Robot System for Distance Education|
@@ -68,6 +70,7 @@
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
 | Evaluating Older Adults Interation with a Mobile Assistive Robot|
 | Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
+| Evolucion de la robotica y nuevas tendencias
 | Exploring Embodiment and Dueling Bandit Learning for Preference Adaptation in Human Robot Interaction|
 | Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot|
 | Ex-Amp Robot: Expressive Robotic Avatar with Multimodal Emotion Detection to Enhance Communication of Users with Motor Disabilities|
@@ -133,7 +136,11 @@
 | ROSBOT: A Low-Cost Autonomous Social Robot|
 | Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
 | Robot Therapy for Prevention of Dementia at Home|
+| Robot socialmente asistencial y de interacción |
 | Robotic assistant for support in speech therapy for children with cerebral palsy|
+| Robot companion for domestic health assistance: Implementation, test and case study under everyday conditions in private apartments|
+| REACH robot: Motion capture-based robotic interfaces to enhance engagement and adherence in pediatric rehabilitation|
+| Robot Behavior Adaptation for Human-Robot Interaction based on Policy Gradient Reinforcement Learning |
 |**S**|
 | Secure handwriting using a robot arm for educational purpose|
 | Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans|
@@ -152,6 +159,7 @@
 | Technique for automatic emotion recognition by body gestures analysis|
 | The Effects of a Robot Game Environment on Computer Programming Education for Elementary School Students|
 | The Expression of Mental States in a Humanoid Robot|
+| The Evaluation of Different Roles For Domestic Social Robots|
 | The Positive Effects of Verbal Encouragement in Mathematics Education Using a Social Robot|
 | The Real-Time Facial Imitation by a Social Humanoid Robot|
 | The Role that an Educational Robot Plays|
