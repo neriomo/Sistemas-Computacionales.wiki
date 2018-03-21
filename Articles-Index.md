@@ -75,6 +75,7 @@
 | Empathy between Human and Robot?|
 |**F**|
 | Faces of Emotion Investigating Emotional Facial Expressions Towards|
+| Facial Emotion Recognition Based On EOG Toward Emotion Detection For Human Robot Interaction| 
 | Field Trial of Networked Social Robots in a Shopping Mall|
 | Fostering Science and Technology Interest in Chilean Children with Educational Robot Kits|
 |**G**|

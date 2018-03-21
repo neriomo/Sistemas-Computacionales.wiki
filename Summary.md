@@ -89,6 +89,7 @@ Articles by student.
 * Speech emotion recognition in emotional feedback for Human-Robot Interaction
 * Emotion Recognition based on Heart Rate and Skin Conductance
 * Emotion Detection and Regulation from Personal Assistant Robot in Smart Environment
+* Facial Emotion Recognition Based On EOG Toward Emotion Detection For Human Robot Interaction
 ================================================================================
 * Multimodal spontaneous emotion corpus for human behavior analysis!
 * Multimodal emotion recognition using deep learning architectures
