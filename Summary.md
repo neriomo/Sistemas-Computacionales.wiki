@@ -66,15 +66,16 @@ Enlaces de Artículos Subidos
 ---
 
 #### Kenia Vergara
+* A Facial Expression Emotion Recognition Based Human-robot Interaction System
 * A Feasibility Study Evaluating the Emotionally Expressive Robot SAM
 * A Model for an Emotional Respondent Robot
 * Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities
+* Encoding Cultures in Robot Emotion Representation
 * Emotional or Social How to Enhance Human Robot
 * Expressing Emotions through Color, Sound, and Vibration with an Appearance-Constrained Social Robot
-* Faces of Emotion Investigating Emotional Facial Expressions Towards
-* Investigating the Real World Impact of Emotion Portrayal through
+* Facial expressions recognition with an emotion expressive robotic head
 * ISR RobotHead Robotic Head with LCD based Emotional Expressiveness
-* Personalized Robot Emotion Representation through Retrieval of Memories
+* Recognizing Emotional Body Language Displayed by a Human-like Social Robot
 * Teaching Emotion Expressions to a Human
 * The Expression of Mental States in a Humanoid Robot
 ---
