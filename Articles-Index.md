@@ -77,7 +77,6 @@
 | Etho-robotics: What kind kind of behaviour can we learn learn from the animals|
 | Empathy between Human and Robot?|
 |**F**|
-| Faces of Emotion Investigating Emotional Facial Expressions Towards|
 | Facial Emotion Recognition Based On EOG Toward Emotion Detection For Human Robot Interaction| 
 | Field Trial of Networked Social Robots in a Shopping Mall|
 | Fostering Science and Technology Interest in Chilean Children with Educational Robot Kits|
@@ -99,7 +98,6 @@
 | Integrating Arduino-based Educational Mobile Robots in ROS|
 | Interactive Social Robots in Special Education|
 | Introducing i-puck An Educational Mobile Robot|
-| Investigating the Real World Impact of Emotion Portrayal through|
 | ISR RobotHead Robotic Head with LCD based Emotional Expressiveness|
 |**J**|
 | JACO Assistive Robotic Device: Empowering People With Disabilities Through Innovative Algorithms|
@@ -118,7 +116,6 @@
 |**O**|
 |On the utilization of social animals as a model for social robotics|
 |**P**|
-| Personalized Robot Emotion Representation through Retrieval of Memories|
 | Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
 | Preliminary Design of Interactive Visual Mobile Programming on Educational Robot ADROIT V1|
 | ProCRob Architecture for Personalized Social Robotics|
