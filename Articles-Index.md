@@ -7,9 +7,11 @@
 | Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
 | Adaptive and Personalised Robots - Learning from Users Feedback|
 | Affective Touch in human-robot interaction: Conveying Emotion to the Nao Robot|
+| A Facial Expression Emotion Recognition Based Human-robot Interaction System |
+| A Feasibility Study Evaluating the Emotionally Expressive Robot SAM|
 | A Hormone-Driven Epigenetic Mechanism for Adaptation in Autonomous Robots|
 | A Humanoid Robot as a Teaching assistant for primary education|
-| A Model for an Emotional Respondent Robot
+| A Model for an Emotional Respondent Robot|
 | Analysis of Multi-party Human Interaction towards a Robot Mediator|
 | An Architecture for Emotional and Context-Aware Associative Learning for Robot Companions|
 | An investigation of the needs on educational robots|
@@ -25,7 +27,6 @@
 | A Novel Concept of the Rehabilitation Training Coach Robot for Patients with Disability|
 | A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders|
 | A Friendly Mobile Entertainment Robot for Disabled Children|
-| A Feasibility Study Evaluating the Emotionally Expressive Robot SAM|
 |**B**|
 |Bimodal information analysis for emotion recognition|
 |Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
@@ -67,6 +68,7 @@
 | Emotion Detection and Regulation from Personal Assistant Robot in Smart Environment|
 | Emotion recognition in context|
 | Emotion Recognition basedon Heart Rate and Skin Conductance|
+| Encoding Cultures in Robot Emotion Representation|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
 | Evaluating Older Adults Interation with a Mobile Assistive Robot|
 | Evaluating Peer Versus Teacher Robot within Educational Scenario of Programming Learning|
@@ -78,6 +80,7 @@
 | Empathy between Human and Robot?|
 |**F**|
 | Facial Emotion Recognition Based On EOG Toward Emotion Detection For Human Robot Interaction| 
+| Facial expressions recognition with an emotion expressive robotic head|
 | Field Trial of Networked Social Robots in a Shopping Mall|
 | Fostering Science and Technology Interest in Chilean Children with Educational Robot Kits|
 |**G**|
@@ -123,6 +126,7 @@
 |**R**|
 | r-Learning Services for Elementary School Students with a Teaching Assistant Robot|
 | Rapyuta: A Cloud Robotics Platform|
+| Recognizing Emotional Body Language Displayed by a Human-like Social Robot|
 | Reference Adaptation for Robots in Physical Interactions With Unknown Environments|
 | RoboParrot 2.0: A Multi-Purpose Social Robot|
 | Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality|
