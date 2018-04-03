@@ -119,6 +119,7 @@
 |**O**|
 |On the utilization of social animals as a model for social robotics|
 |**P**|
+| Personalizing Robot Behavior for Interruption in Social Human-Robot Interaction|
 | Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
 | Preliminary Design of Interactive Visual Mobile Programming on Educational Robot ADROIT V1|
 | ProCRob Architecture for Personalized Social Robotics|
