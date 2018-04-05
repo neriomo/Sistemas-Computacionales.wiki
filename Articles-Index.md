@@ -68,6 +68,7 @@
 | Emotion Detection and Regulation from Personal Assistant Robot in Smart Environment|
 | Emotion recognition in context|
 | Emotion Recognition basedon Heart Rate and Skin Conductance|
+| Emotion Recognition using wireless signals|
 | Encoding Cultures in Robot Emotion Representation|
 | Enhancement of Attachment Behavior Model for Social Robot to Adapt in Daily Living Environments|
 | Evaluating Older Adults Interation with a Mobile Assistive Robot|
