@@ -163,6 +163,8 @@ Enlaces de Artículos Subidos
 * A Humanoid Robot as a Teaching assistant for primary education
 * An investigation of the needs on educational robots
 * A Robot as a Teaching Assistant in an English Class
+* CardBot - Assistive Technology for Visually Impaired in Educational Robotics: Experiments and Results
+* Building Successful Long Child-Robot Interactions in a Learning Context
 * Child, Robot and Educational Material A Triadic Interaction
 * Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot
 * Cloud based low cost educational robot
@@ -185,16 +187,20 @@ Enlaces de Artículos Subidos
 * Interactive Social Robots in Special Education.pdf
 * Introducing i-puck An Educational Mobile Robot
 * Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education
+* Learning by teaching a robot
 * Long Term Effects of Educational Robots on a Grade 9 Girls Perceptions of Science and Math
 * Making Live Theatre with Multiple Robots as Actors
 * MiniDelta Educational Robot with Parallel Kinematic Structure
 * My Classroom Robot Exploring Telepresence for K-12 Education in a Virtual Environment
+* Pepper Learns Together with Children
 * Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class
 * Preliminary Design of Interactive Visual Mobile Programming on Educational Robot ADROIT V1
+* Providing a Robot with Learning Abilities Improves its Perception by Users
 * r-Learning Services for Elementary School Students with a Teaching Assistant Robot
 * Robotics in Education Plastic Bottle Based Robots for Understanding Morph-Functionality
 * Robots and NEE Learning by playing with robots in an inclusive school setting
 * Robots Educate in Style The Effect of Context and Non verbal Behaviour on Childrens Perceptions of Warmth and Competence
+* Robot Online Learning to Lift Weights
 * Secure handwriting using a robot arm for educational purpose
 * Social Robot as an Assistive Tool in the Classroom
 * Social Robots in Educational Institutions
