@@ -28,9 +28,11 @@
 | A Robotic Treatment Approach to promote Social Interaction Skills for Children with Autism Spectrum Disorders|
 | A Friendly Mobile Entertainment Robot for Disabled Children|
 |**B**|
-|Bimodal information analysis for emotion recognition|
-|Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
+| Bimodal information analysis for emotion recognition|
+| Bio-Inspired Therapeutic Pet Robots: Review and Future Direction|
+| Building Successful Long Child-Robot Interactions in a Learning Context|
 |**C**|
+| CardBot - Assistive Technology for Visually Impaired in Educational Robotics: Experiments and Results|
 | Child, Robot and Educational Material A Triadic Interaction|
 | Children’s Peer Assessment and Self-disclosure in the Presence of an Educational Robot|
 | Cloud-assisted Humanoid Robotics for Affective Interaction|
@@ -108,6 +110,7 @@
 |**K**|
 | Kindergarten Assistive Robotics (KAR) as a Tool for Spatial Cognition Development in Pre-school Education|
 |**L**|
+| Learning by teaching a robot|
 | Long Term Effects of Educational Robots on a Grade 9 Girls Perceptions of Science and Math|
 |**M**|
 | Making Live Theatre with Multiple Robots as Actors|
@@ -120,11 +123,13 @@
 |**O**|
 |On the utilization of social animals as a model for social robotics|
 |**P**|
+| Pepper Learns Together with Children|
 | Personalizing Robot Behavior for Interruption in Social Human-Robot Interaction|
 | Physical Learning Activities with a Teaching Assistant Robot in Elementary School Music Class|
 | Preliminary Design of Interactive Visual Mobile Programming on Educational Robot ADROIT V1|
 | ProCRob Architecture for Personalized Social Robotics|
 | Proposal of a Cloud-based Agent for Social Human-Robot Interaction that Learns from the Human Experimenters|
+| Providing a Robot with Learning Abilities Improves its Perception by Users |
 |**R**|
 | r-Learning Services for Elementary School Students with a Teaching Assistant Robot|
 | Rapyuta: A Cloud Robotics Platform|
@@ -135,6 +140,7 @@
 | Robots and NEE Learning by playing with robots in an inclusive school setting|
 | Robots Educate in Style The Effect of Context and Non verbal Behaviour on Childrens Perceptions of Warmth and Competence|
 | Robots for Humanity: Using Assistive Robots to Empower People with Disabilities|
+| Robot Online Learning to Lift Weights|
 | Robot Social Skills for Enhancing Social Interaction in Physical Training|
 | ROSBOT: A Low-Cost Autonomous Social Robot|
 | Rospeex: A Cloud Robotics Platform for Human-Robot Spoken Dialogues|
