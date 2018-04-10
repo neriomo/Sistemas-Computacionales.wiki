@@ -63,6 +63,8 @@ Enlaces de Artículos Subidos
 * Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress
 * Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans
 * Design and development of the social humanoid robot named Ribo
+* Arduviz, A Visual Programming IDE for Arduino
+*Image classification system based on Deep Learning applied to the recognition of traffic signs for intelligent robotic vehicle navigation purposes
 ---
 
 #### Kenia Vergara
