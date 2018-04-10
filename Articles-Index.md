@@ -16,6 +16,7 @@
 | An Architecture for Emotional and Context-Aware Associative Learning for Robot Companions|
 | An investigation of the needs on educational robots|
 | An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
+| Arduviz, A Visual Programming IDE for Arduino|
 | A Robot as a Teaching Assistant in an English Class|
 | A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
 | A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
@@ -97,6 +98,7 @@
 | How Different Types of Animal Robots Differently Influence Elder and Younger Peoples Mental States|
 | Humans attribute emotions to a robot that shows simple behavioural patterns borrowed from dog behaviour|
 |**I**|
+| Image classification system based on Deep Learning applied to the recognition of traffic signs for intelligent robotic vehicle navigation purposes|
 | Impact of Using an Educational Robot-Based?Learning System on Students Motivation in Elementary Education|
 | Improving Human-Human Collaboration Between Children With a Social Robot|
 | Incorporating educational robots and visual programming environments in introductory programming courses|
