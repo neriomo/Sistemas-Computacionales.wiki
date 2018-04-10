@@ -63,7 +63,7 @@ Enlaces de Artículos Subidos
 * Mobile Robotic Rehabilitation Assistant for walking and Orientation Training of Stroke Patients: A Report on Work in Progress
 * Sensor Network Architecture to Measure Characteristics of a Handshake Between Humans
 * Design and development of the social humanoid robot named Ribo
-*Image classification system based on Deep Learning applied to the recognition of traffic signs for intelligent robotic vehicle navigation purposes
+* Image classification system based on Deep Learning applied to the recognition of traffic signs for intelligent robotic vehicle navigation purposes
 * Arduviz, A Visual Programming IDE for Arduino
 ---
 
