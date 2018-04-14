@@ -71,6 +71,7 @@ Enlaces de Artículos Subidos
 * A Facial Expression Emotion Recognition Based Human-robot Interaction System
 * A Feasibility Study Evaluating the Emotionally Expressive Robot SAM
 * A Model for an Emotional Respondent Robot
+* Arisco un robot social con capacidad de interaccion, motivacion y aprendizaje
 * Designing Emotionally Expressive Robots A Comparative Study on the Perception of Communication Modalities
 * Encoding Cultures in Robot Emotion Representation
 * Emotional or Social How to Enhance Human Robot
