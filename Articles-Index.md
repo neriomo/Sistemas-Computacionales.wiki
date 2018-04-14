@@ -17,6 +17,7 @@
 | An investigation of the needs on educational robots|
 | An RGB-D Based Social Behavior Interpretation System for a Humanoid Social Robot|
 | Arduviz, A Visual Programming IDE for Arduino|
+| Arisco un robot social con capacidad de interaccion, motivacion y aprendizaje|
 | A Robot as a Teaching Assistant in an English Class|
 | A Robotic Coach Architecture for Elder Care (ROCARE) Based on Multi-user Engagement Models|
 | A Robotic Coach Architecture for Multi-user Human-Robot Interaction (RAMU) with the Elderly and Cognitively Impaired|
