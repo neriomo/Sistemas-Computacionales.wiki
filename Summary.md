@@ -228,6 +228,7 @@ Enlaces de Artículos Subidos
 * Robot Therapy for Prevention of Dementia at Home    (2)
 * The little robot that could ... maybe (4)
 * Robot socialmente asistencial y de interacción (7)
-* The Evaluation of Different Roles For Domestic Social Robots
+* The Evaluation of Different Roles For Domestic Social Robots (8)
 * Evolucion de la robotica y nuevas tendencias
+* Intelligent Social Robots in the wild (9)
 
