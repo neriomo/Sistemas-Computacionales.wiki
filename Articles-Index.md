@@ -4,6 +4,7 @@
 | A cloud based chat robot using dialogue histories for elderly people|
 | Adaptation of Robot Physical Behaviour to Human Fatigue in Human-Robot Co-Manipulation|
 | Adaptation to a humanoid robot in a collaborative joint task|
+| Adapting a Robot's Linguistic Style Based on Socially-Aware Reinforcement Learning |
 | Adapting Human Motions to Humanoid Robots Through Time Warping Based on a General Motion Feasibility Index|
 | Adaptive and Personalised Robots - Learning from Users Feedback|
 | Affective Touch in human-robot interaction: Conveying Emotion to the Nao Robot|
