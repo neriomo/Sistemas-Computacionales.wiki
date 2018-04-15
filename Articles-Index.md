@@ -105,6 +105,7 @@
 | Incorporating educational robots and visual programming environments in introductory programming courses|
 | Information-Driven Multi-Robot Behavior Adaptation to Emotional Intention in Human-Robot Interaction|
 | Integrating Arduino-based Educational Mobile Robots in ROS|
+| Intelligent Social Robots in the wild |
 | Interactive Social Robots in Special Education|
 | Introducing i-puck An Educational Mobile Robot|
 | ISR RobotHead Robotic Head with LCD based Emotional Expressiveness|
