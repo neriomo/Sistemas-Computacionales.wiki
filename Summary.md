@@ -65,6 +65,7 @@ Enlaces de Artículos Subidos
 * Design and development of the social humanoid robot named Ribo
 * Image classification system based on Deep Learning applied to the recognition of traffic signs for intelligent robotic vehicle navigation purposes
 * Arduviz, A Visual Programming IDE for Arduino
+* Fostering the NAO Plataform as an Elderly care Robot
 ---
 
 #### Kenia Vergara
