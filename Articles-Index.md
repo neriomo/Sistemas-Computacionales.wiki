@@ -89,6 +89,7 @@
 | Facial expressions recognition with an emotion expressive robotic head|
 | Field Trial of Networked Social Robots in a Shopping Mall|
 | Fostering Science and Technology Interest in Chilean Children with Educational Robot Kits|
+| Fostering the NAO Plataform as an Elderly care Robot|
 |**G**|
 | Geek Toys for Non-Techies Using Robots in Introductory Programming Courses for Computer Science Non-Majors|
 | Growing Growth Mindset with a Social Robot Peer|
