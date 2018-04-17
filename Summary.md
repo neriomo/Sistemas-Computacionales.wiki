@@ -140,6 +140,7 @@ Enlaces de Artículos Subidos
 * Robotic assistant for support in speech therapy for children with cerebral palsy
 * Robot companion for domestic health assistance: Implementation, test and case study under everyday conditions in private apartments
 * REACH robot: Motion capture-based robotic interfaces to enhance engagement and adherence in pediatric rehabilitation
+* Design and development of a personal robot doctor for healthcare
 ---
 
 #### Jesús García
