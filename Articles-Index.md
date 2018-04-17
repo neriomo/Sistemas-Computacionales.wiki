@@ -62,6 +62,7 @@
 | Discrimination between genuine versus fake emotion using long-short term in memory with parametric bies and facial landmarks|
 | Diseño preliminar de interfaces de realidad aumentada robot asistencial asibot|
 | Donnie Robot: Towards an Accessible And Educational Robot for Visually Impaired People|
+| Design and development of a personal robot doctor for healthcare|
 |**E**|
 | Educational Outdoor Mobile Robot for Trash Pickup|
 | Educational Robots as Collaborative Learning Objects for Teaching Computer Science|
